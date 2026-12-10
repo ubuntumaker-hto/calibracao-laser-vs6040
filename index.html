@@ -5,8 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Calibração Laser VS6040</title>
   <link rel="stylesheet" href="style.css?v=0.7.1">
+    <link rel="stylesheet" href="analytics.css">
+    <script type="module">
+        import { initAnalytics } from "./analytics.js";
+
+        initAnalytics({
+            measurementId: "G-M36REG812P",
+            productionUrl: new URL("https://ubuntumaker-hto.github.io/calibracao-laser-vs6040/"),
+            pageTitle: "Calibração Laser VS6040",
+            environment: "test",
+            preferenceKey: "ubuntumaker-calibracao-laser-vs6040-analytics-v1",
+            cookiePrefix: "um_calibracao_laser_vs6040",
+            notice: document.querySelector("#aviso-cookies"),
+            preferences: document.querySelector("#preferencias-cookies"),
+            accept: document.querySelector("#aceitar-cookies"),
+            refuse: document.querySelector("#recusar-cookies"),
+        });
+    </script>
 </head>
 <body>
+
+<section id="aviso-cookies" class="aviso-cookies" aria-label="Cookies de estatísticas" hidden>
+    <p>Com sua autorização, usamos cookies do Google Analytics para medir visitas.</p>
+    <div class="acoes-cookies">
+        <button id="aceitar-cookies" type="button">Aceitar</button>
+        <button id="recusar-cookies" type="button">Recusar</button>
+    </div>
+</section>
+
   <main class="app-shell">
     <header class="page-header">
       <p class="eyebrow">UbuntuMaker</p>
@@ -262,6 +288,9 @@
   </main>
 
   <div id="appVersion" class="app-version" title="Versão do gerador carregada">carregando...</div>
-  <script src="script.js?v=0.7.1"></script>
+  <script src="script.js?v=0.8.0"></script>
+<button id="preferencias-cookies" type="button" aria-controls="aviso-cookies" hidden>
+    Preferências de cookies
+</button>
 </body>
 </html>
